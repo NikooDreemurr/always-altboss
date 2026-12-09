@@ -1,0 +1,10 @@
+{
+  "id": "always-altboss",
+  "packs": [
+	{
+	  "path": "mod.pck",
+	  "phase": "early",
+	  "override": true
+	}
+  ]
+}

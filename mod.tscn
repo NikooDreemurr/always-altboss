@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://r0dg078qus0i"]
+
+[ext_resource type="Script" uid="uid://c15tiathmyluy" path="res://mods/always-altboss/mod.gd" id="1"]
+
+[node name="Mod" type="Node" unique_id=1341309896]
+script = ExtResource("1")
